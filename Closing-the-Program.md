@@ -1,0 +1,1 @@
+The program can be easily closed by entering the command `close` which will close the program without saving any history.
