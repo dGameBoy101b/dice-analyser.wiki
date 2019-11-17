@@ -1,0 +1,1 @@
+If you are ever unsure as to what to type next, you can enter the command `help` to show the in-program help section which summaries the information in this wiki. If you need even more help, you can visit this wiki at [https://github.com/dGameBoy101b/dice-analyser/wiki/](https://github.com/dGameBoy101b/dice-analyser/wiki/).
