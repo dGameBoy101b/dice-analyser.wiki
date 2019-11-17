@@ -1,0 +1,5 @@
+The easiest and simplest way to indicate the range of a dice pool is to use just single whole number size. Just using the size will indicate a dice that can roll any whole number greater than or equal to 1 and lesser than or equal to the given whole number, like most physical dice. The size can also be negative which will result in possible rolls greater than or equal to the given whole number and lesser than or equal to -1. Sizes of 1, 0, and -1 don't make any sense and therefore cannot be used.
+
+A positive size in a dice pool can be written as `1d+'size'` or `1d'size'` where `'size'` is the whole number size of each dice in the pool. A negative size is written as `1d-'size'`.
+
+As an example, a `1d6` dice pool has only one dice that can roll either a 1, 2, 3, 4, 5, or 6 while a `1d-6` has a dice that can roll either a -1, -2, -3, -4, -5, or -6.
