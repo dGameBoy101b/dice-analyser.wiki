@@ -1,0 +1,5 @@
+The range of a dice pool can be fully customised using custom ranges but dice with more faces will take longer to type the custom range for. A custom dice range lists exactly all of the possible results for the roll of each dice in the pool and has no upper limit on the number of possibilities but must have at least two different possibilities. Values in a custom range can be repeated and duplicated to increase the likelihood of a result of said duplicated value.
+
+Each whole number value in the custom range is separated by a comma (`,`) and the entire range is encased by curly brackets (`{}`). The general form of a custom range is `{'face','...','face'}` where each `'face'` is a whole number and `'...'` indicates infinite possible expandability.
+
+An example of a custom range is `2d{1,-2,4,-8,999,999}` which rolls two dice that could each roll 1, -2, 4, 8, or 999 with it being twice as likely to roll 999 than any other result.
