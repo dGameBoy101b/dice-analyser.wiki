@@ -1,0 +1,5 @@
+To start analysing your very own dice roll formulas you need to understand the basic components of a roll formula. These components are modifiers and dice pools and can only be added or subtracted from each other like a normal maths equation. Addition is performed between two components that are separated by a plus sign (`+`) in the roll formula while subtraction is performed using a minus sign or hyphen (`-`).
+
+Modifiers have a constant value, which maybe positive or negative, that is applied to every statistic. A positive modifier can be written as `+'mod'` or simply `'mod'` where `'mod'` is the whole number value of the modifier, while a negative modifier is written as `-'mod'`.
+
+Dice pools, on the other hand, are a group of the same dice which each can roll any number in their given range. A dice pool takes the general form of `'quant'd'range'` where `'quant'` is the number of duplicates in this dice pool, while `'range'` is the possible whole number results each dice can roll.
