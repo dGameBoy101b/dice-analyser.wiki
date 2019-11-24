@@ -1,0 +1,3 @@
+Sometimes when you're rolling dice you want to ignore the highest or lowest result which will affect your chances of getting a higher total or a lower total: this is dice dropping. Each dice pool in your formula can be told to drop the highest result, the lowest result, or to perform no dropping at all.
+
+To drop the highest result, simply add a `v` just before the dice separator like so `'quant'vd'range'`. To drop the lowest result, simply add a `^` just before the dice separator like so `'quant'^d'range'`. And to perform no dropping just omit both of these flags, `'quant'd'range'`.
