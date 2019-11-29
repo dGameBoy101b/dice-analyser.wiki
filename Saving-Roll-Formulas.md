@@ -1,0 +1,3 @@
+You can save your favourite dice formulas, probably all the rolls you need for playing a character, in text files. These text files are stored in a `formulas` folder next to the dice analyser application which means you can share them to other people using any file or text sharing service.
+
+To save a dice formula in the application, just roll the formula first and then enter `save 'name'` where `'name'` is the name you want to give to that dice formula. This will make a new text file called `'name'.txt` in that `formulas` folder which has your formula saved in it. Dice formulas that have already been saved can be updated or over-written by saving a different formula using the same name and then entering `y` when asked for confirmation.
