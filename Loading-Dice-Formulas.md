@@ -1,0 +1,3 @@
+It's great being able to save these dice formulas but how do you use them? Well, your newly saved dice formulas can be loaded into the application.
+
+To roll a saved formula in the application, just enter `load 'name'` where `'name'` is the name you used previously to save a dice formula. This will roll the saved formula and cannot be used to copy this same dice formula to another named text file using the `save` command. However you can do this by duplicating and renaming the text file named `'name'.txt`.
