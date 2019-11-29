@@ -7,3 +7,6 @@
 * [Fudge/Fate Dice](https://github.com/dGameBoy101b/dice-analyser/wiki/Fudge-Fate-Dice)
 * [Basic Dice Dropping](https://github.com/dGameBoy101b/dice-analyser/wiki/Basic-Dice-Dropping)
 * [Custom Dice Ranges](https://github.com/dGameBoy101b/dice-analyser/wiki/Custom-Dice-Ranges)
+* [Saving Dice Formulas](https://github.com/dGameBoy101b/dice-analyser/wiki/Saving-Dice-Formulas)
+* [Loading Dice Formulas](https://github.com/dGameBoy101b/dice-analyser/wiki/Loading-Dice-Formulas)
+* [Importing Dice Formulas](https://github.com/dGameBoy101b/dice-analyser/wiki/Importing-Dice-Formulas)
