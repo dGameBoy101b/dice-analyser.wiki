@@ -1,0 +1,5 @@
+You can also import dice formulas from other places or people by either copying the text file with the dice formula in it or copying the formula into a text file.
+
+To use the file method, simply download the text file with the dice formula in it and move it to the `formulas` folder next to the application. You should make sure that any files already in there don't have the same name as the one you're importing or one of them may be deleted in order to replace it.
+
+To use the text method, copy the formula into your clipboard using `Ctrl+c` and then paste it into a new text file using Notepad. New text files can be created by pressing `Ctrl+n` while Notepad is open. This new file should then be renamed to the name of the formula with `.txt` as the file extension, and moved into the `formulas` folder.
